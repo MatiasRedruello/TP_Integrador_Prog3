@@ -1,0 +1,17 @@
+<%- include("partials/head.ejs") %> 
+<%- include("partials/header.ejs") %> 
+
+    <main>
+        <section class="contenedor-getIdProducto">
+            <!-- Formulario GET producto por id -->
+            <form id="getIdProductoForm">
+                <label for="idProd">Id del producto</label>
+                <input type="number" name="idProd" id="idProd" required>
+                <input type="submit" value="Consultar producto" class="btn">
+            </form>
+        </section>
+        <section id="contenedor-productos" class="caja-alerta"></section>
+    </main>
+
+    <script src="/js/get.js"></script>
+<%- include("partials/footer.ejs") %>

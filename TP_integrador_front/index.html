@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alta llanta - Bienvenida</title>
+    <!-- Vinculo el favicon de la aplicación -->
+    <link rel="icon" href="img/logo-altallanta.svg" type="image/svg+xml">
+    <!-- Vinculo mi hoja de estilos hecha desde cero -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header class="header-totem">
+        <div class="marca-container">
+            <img src="img/logo-altallanta.svg" alt="Logo del local" class="logo-img">
+            <span class="nombre-empresa">Alta llanta</span>
+        </div>
+    </header>
+
+    <main class="contenedor-centrado">
+        <section class="tarjeta-bienvenida">
+            <h1>¡Bienvenido!</h1>
+            <p class="subtitulo">Ingresá tu nombre para comenzar tu pedido</p>
+
+            <!-- Formulario para capturar el nombre del cliente -->
+            <form id="form-bienvenida" class="form-bienvenida">
+                <label for="input-nombre" class="label-form">Tu nombre:</label>
+                <input 
+                    type="text" 
+                    id="input-nombre" 
+                    class="input-form" 
+                    placeholder="Ingrese su nombre" 
+                    autocomplete="off"
+                    required
+                >
+                <!-- Párrafo donde voy a mostrar un mensaje si el nombre es muy corto -->
+                <p id="mensaje-error" class="mensaje-error"></p>
+
+                <button type="submit" class="btn-principal">Comenzar pedido</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="footer-totem">
+        <p>TP Integrador - Programación III (UTN Avellaneda)</p>
+    </footer>
+
+    <!-- Cargo la lógica de la pantalla de bienvenida -->
+    <script src="js/bienvenida.js"></script>
+</body>
+</html>

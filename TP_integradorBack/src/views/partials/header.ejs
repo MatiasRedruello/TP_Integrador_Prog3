@@ -1,0 +1,33 @@
+<header>
+    <section id="logo">
+        <div id="logo-container">
+            <img class="img-logo" src="/img/logo-altallanta.svg" alt="Alta llanta">
+        </div>
+        <h2 class="logo-titulo">@LTA LLANTA</h2>
+    </section>
+    <nav>
+        <!-- Corrijo el atributo class para que me tome los estilos flex del menú -->
+        <ul class="lista-nav">
+            <li>
+                <a href="/dashboard/principal">Principal</a>
+            </li>
+            <li>
+                <a href="/dashboard/consultar">Obtener</a>
+            </li>
+            <li>
+                <a href="/dashboard/crear">Crear</a>
+            </li>
+            <li>
+                <a href="/dashboard/modificar">Modificar</a>
+            </li>
+            <li>
+                <a href="/dashboard/eliminar">Eliminar</a>
+            </li>
+            <li>
+                <form action="/logout" method="POST" id="lougout-form">
+                    <input type="submit" value="Logout" class="btn btn-rojo">
+                </form>
+            </li>                
+        </ul>
+    </nav>
+</header>

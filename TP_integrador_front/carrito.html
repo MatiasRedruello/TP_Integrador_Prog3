@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alta llanta - Carrito</title>
+    <link rel="icon" href="img/logo-altallanta.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/styles.css">
+    <!-- Cargo la librería jsPDF desde su CDN para generar el ticket en PDF -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+    <header class="header-totem">
+        <div class="marca-container">
+            <img src="img/logo-altallanta.svg" alt="Logo del local" class="logo-img">
+            <span class="nombre-empresa">Alta llanta</span>
+        </div>
+
+        <div class="header-usuario">
+            <span class="saludo-usuario">Hola, <strong id="nombre-cliente"></strong></span>
+            <a href="productos.html" class="btn-volver">Seguir comprando</a>
+        </div>
+    </header>
+
+    <main class="contenedor-carrito">
+        <div class="carrito-encabezado">
+            <h1>Tu pedido</h1>
+            <p class="subtitulo-catalogo">Revisá las cantidades antes de confirmar tu compra</p>
+        </div>
+
+        <!-- Acá dibujo  cada producto del carrito -->
+        <section id="lista-carrito" class="lista-carrito"></section>
+
+        <!-- Bloque inferior con el total calculado y los botones de acción -->
+        <section id="resumen-carrito" class="resumen-carrito">
+            <p class="texto-total">Total a pagar: <strong id="total-carrito">$0</strong></p>
+
+            <div class="acciones-carrito">
+                <button type="button" id="btn-vaciar" class="btn-secundario">Vaciar carrito</button>
+                <button type="button" id="btn-confirmar" class="btn-principal">Confirmar compra</button>
+            </div>
+        </section>
+
+        <p id="mensaje-carrito" class="mensaje-feedback"></p>
+    </main>
+
+    <!-- Modal de confirmación de compra -->
+    <div id="modal-confirmacion" class="modal-fondo modal-oculto">
+        <div class="modal-caja">
+            <h2>¿Confirmar tu pedido?</h2>
+            <p id="modal-texto-total" class="subtitulo">Vas a finalizar tu compra.</p>
+            <div class="modal-botones">
+                <button type="button" id="btn-cancelar-modal" class="btn-secundario">Cancelar</button>
+                <button type="button" id="btn-aceptar-modal" class="btn-principal">Sí, confirmar y descargar ticket</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer-totem">
+        <p>TP Integrador - Programación III (UTN Avellaneda)</p>
+    </footer>
+
+    <!-- Cargo la lógica del carrito -->
+    <script src="js/carrito.js"></script>
+</body>
+</html>

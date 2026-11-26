@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alta llanta - Catálogo</title>
+    <link rel="icon" href="img/logo-altallanta.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header class="header-totem">
+        <div class="marca-container">
+            <img src="img/logo-altallanta.svg" alt="Logo del local" class="logo-img">
+            <span class="nombre-empresa">Alta llanta</span>
+        </div>
+
+        <!-- Muestro el nombre del cliente guardado en sesión y el enlace al carrito -->
+        <div class="header-usuario">
+            <span class="saludo-usuario">Hola, <strong id="nombre-cliente"></strong></span>
+            <a href="carrito.html" class="btn-carrito">
+                Carrito (<span id="contador-carrito">0</span>)
+            </a>
+        </div>
+    </header>
+
+    <main class="contenedor-catalogo">
+        <div class="catalogo-encabezado">
+            <h1>Elegí tus productos</h1>
+            <p class="subtitulo-catalogo">Seleccioná lo que quieras agregar a tu pedido</p>
+            <!-- Acá muestro avisos de carga, error o confirmación al agregar un ítem -->
+            <p id="mensaje-feedback" class="mensaje-feedback"></p>
+        </div>
+
+        <!-- Primera categoría: Urbanas -->
+        <section class="seccion-categoria">
+            <h2 class="titulo-categoria">Urbanas</h2>
+            <div id="contenedor-urbanas" class="grilla-productos"></div>
+        </section>
+
+        <!-- Segunda categoría: Deportivas -->
+        <section class="seccion-categoria">
+            <h2 class="titulo-categoria">Deportivas</h2>
+            <div id="contenedor-deportivas" class="grilla-productos"></div>
+        </section>
+    </main>
+
+    <footer class="footer-totem">
+        <p>TP Integrador - Programación III (UTN Avellaneda)</p>
+    </footer>
+
+    <!-- Cargo la lógica del catálogo -->
+    <script src="js/productos.js"></script>
+</body>
+</html>
